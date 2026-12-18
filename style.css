@@ -9,6 +9,11 @@ body{
     background-color: rgb(208, 210, 211);
     padding: 20px;
 }
+.logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
 .card{
     display: flex;
     flex-direction: column;
@@ -35,6 +40,11 @@ img{
     height: 25px;
     border-radius: 10px;
 }
+#sort{
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+}
 .main{
     padding: 20px;
 }
@@ -42,4 +52,25 @@ img{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
+}
+.hidden{
+    display: none;
+}
+.forma{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+    margin-left: 500px;
+    margin-top: 50px;
+    border: 2px black solid;
+    border-radius: 10px;
+}
+button{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
 }

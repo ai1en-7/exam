@@ -8,7 +8,14 @@
 </head>
 <body>
     <header class="header">
-        <h2>Список сотредников</h2>
+        <div class="logo">
+            <h2>Список сотредников</h2>
+            <div class="user">
+                <p class="profil"></p>
+                <button class="exit">выйти</button>
+            </div>
+        </div>
+        
         <nav class="nav">
             <div class="search">
                 <input type="text" id="search" placeholder="поиск">
@@ -23,6 +30,11 @@
             <label><input type="checkbox" id="like">Избранные</label>
         </nav>
     </header>
+    <div class="forma">
+        <label for="name">Имя:</label>
+        <input type="text" id="name">
+        <button class="btn">Войти</button>
+    </div>
     <main class="main">
         <div class="list"></div>
     </main>

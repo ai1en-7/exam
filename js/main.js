@@ -1,6 +1,7 @@
 import { AllUsers, searchuser} from "./api.js";
 import { normalList } from "./normal.js";
 import {showerror, renderusers, add_fav} from "./ui.js";
+import { saveuser, load_info } from "./storage.js";
 
 let allusers = []
 let favorites = []
@@ -56,4 +57,44 @@ search.addEventListener('input', ()=>{
 })
 
 
+
+function add_user(){
+    const name = document.querySelector('#name').value
+    saveuser(name)
+}
+
+function load_user(){
+    const user = load_info()
+    const forma = document.querySelector('.forma')
+    const user_blok = document.querySelector('.user')
+    const profil = document.querySelector('.profil')
+    const list = document.querySelector('.list')
+    if (user){
+        profil.textContent = user
+        forma.classList.add('hidden')
+        user_blok.classList.remove('hidden')
+        list.classList.remove('hidden')
+    }else{
+        profil.textContent= ''
+        forma.classList.remove('hidden')
+        user_blok.classList.add('hidden')
+        list.classList.add('hidden')
+    }
+}
+
+
+const exit = document.querySelector('.exit')
+
+exit.addEventListener('click', ()=>{
+    localStorage.removeItem('username')
+    load_user()
+})
+
+const voyti = document.querySelector('.btn')
+voyti.addEventListener('click', ()=>{
+    add_user()
+    load_user()
+})
+
 load()
+load_user()
