@@ -15,3 +15,7 @@ export async function AllUsers(){
 export async function searchuser(query){
     return await request(`${BASE}/users/search?q=${query}`)
 }
+
+export async function getuser(id) {
+    return await request(`${BASE}/users/${id}`)
+}

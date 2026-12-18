@@ -12,13 +12,14 @@ export function renderusers(users, favorites){
     list.innerHTML = users.map(user =>{
         const isFav = favorites.includes(user.id)
         return `
-        <div class="card">
+        <div class="card" data-id="${user.id}">
             <img src="${user.image}" alt="">
             <div class="info">
                 <h4>ФИО: ${user.name} ${user.username}</h4>
                 <p>Возраст: ${user.age}</p>
                 <p>Должность: ${user.company}</p>
                 <p>Email: ${user.email}</p>
+                <p>Телефон: ${user.phone}</p>
             </div>
             <button class="fav ${isFav ? "active" : ""}" data-action="fav" data-id="${user.id}">
                 ${isFav ? "В избранном" : "В избранное"}

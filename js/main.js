@@ -48,4 +48,12 @@ const like = document.querySelector('#like')
 sort.addEventListener('change', apply)
 like.addEventListener('change', apply)
 
+const search = document.querySelector("#search")
+
+search.addEventListener('input', ()=>{
+    const text = document.querySelector("#search").value
+    load(text)
+})
+
+
 load()
