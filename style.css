@@ -1,0 +1,18 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    height: 100px;
+    background-color: rgb(124, 128, 132);
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    height: 400px;
+    border-radius: 10px;
+    border: 2px black solid;
+    padding: 10px
+}
