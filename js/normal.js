@@ -6,6 +6,7 @@ export function normal(user){
         username: user.lastName,
         company: user.company?.title ?? 'Неизвестно',
         email: user.email ?? 'Неизвестно',
+        image: user.image ?? "Неизвестно",
 
         age: user.age,
         address: user.address?.city ?? 'Неизвестно',

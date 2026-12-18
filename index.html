@@ -8,9 +8,19 @@
 </head>
 <body>
     <header class="header">
-        <h1>Список сотредников</h1>
+        <h2>Список сотредников</h2>
         <nav class="nav">
+            <div class="search">
+                <input type="text" id="search" placeholder="поиск">
+                <button class="searchbtn">Поиск</button>
+            </div>
             
+            
+            <select id="sort">
+                <option value="name">По имени</option>
+                <option value="age">По возрасту</option>
+            </select>
+            <label><input type="checkbox" id="like">Избранные</label>
         </nav>
     </header>
     <main class="main">
