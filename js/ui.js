@@ -13,7 +13,7 @@ export function renderusers(users){
         return `
         <div class="card">
             <h3>ФИО: ${user.name} ${user.username}</h3>
-            <h4>Компания: ${user.company}</h4>
+            <h4>Должность: ${user.company}</h4>
             <h4>Email: ${user.email}</h4>
         </div>`
     }).join('')

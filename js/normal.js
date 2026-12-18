@@ -2,13 +2,15 @@
 export function normal(user){
     return{
         id: user.id,
-        name:user.name,
-        username: user.username,
-        company: user.company?.name ?? 'Неизвестно',
+        name:user.firstName,
+        username: user.lastName,
+        company: user.company?.title ?? 'Неизвестно',
         email: user.email ?? 'Неизвестно',
 
+        age: user.age,
         address: user.address?.city ?? 'Неизвестно',
-        phone: user.phone ?? 'Неизвестно'
+        phone: user.phone ?? 'Неизвестно',
+        university: user.university
     }
 }
 

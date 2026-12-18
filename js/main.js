@@ -7,7 +7,7 @@ let allusers = []
 async function load(query = ''){
     try{
         const data = query === '' ? await AllUsers() : "Ничего"
-        allusers = normalList(data)
+        allusers = normalList(data.users)
         renderusers(allusers)
     } catch (error){
         showerror(error.message)
